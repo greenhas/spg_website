@@ -2,7 +2,7 @@
 types: ["review"]
 layout: media
 date: 2026-12-05T14:46:52-05:00
-title: "📚 bookblog:   (❤️❤️🖤🖤🖤)"
+title: "📚 bookblog: Blasfamous, Deluxe Edition (❤️❤️🖤🖤🖤)"
 tags: ["Mirka Andolfo","Blasfamous"]
 media: ["book","comic"]
 titles: [""]
