@@ -2,7 +2,7 @@
 types: ["macro"]
 date: 2026-12-11T10:54:23-05:00
 title: "the Joseph Smith daguerrotype and Ellul's image and word"
-tags: ["Latter-day Saint technical system","Jacques Ellul","image vs. word","Joseph Smith Jr.","Ronald Romig","Lach Mackay","Brother Joseph Again: Exploring the Visual Image of Joseph Smith Jr.]
+tags: ["Latter-day Saint technical system","Jacques Ellul","image vs. word","Joseph Smith Jr.","Ronald Romig","Lach Mackay","Brother Joseph Again: Exploring the Visual Image of Joseph Smith Jr."]
 ---
 As I've been toying with the idea of a larger project on Mormonism as an Ellulian technical system over the past several months, it occurred to me at some point that I thought I knew the right story to introduce this project (in whatever form it takes). In 2022, Ron Romig and Lachlan Mackay published an article in the *John Whitmer Historical Association Journal* announcing the discovery (two years earlier) of a daguerrotype and making an argument that the man portrayed in the picture was Joseph Smith Jr., the founder of Mormonism.
 
