@@ -1,0 +1,14 @@
+---
+types: ["macro"]
+date: 2026-12-17T09:09:11-05:00
+title: "on recommendation algorithms, plannerlust, and (of course) Jacques Ellul"
+tags: ["Jacques Ellul","recommendation algorithms","productivity","planners","efficiency","efficacy","gamification","TTRPGs","Dungeons & Dragons","Etsy","Shopify"]
+---
+
+I dislike recommendation algorithms, and I think I dislike them more the more helpful they are. Perhaps I ought to appreciate receiving a recommendation that I actually appreciate (and sometimes I act on those recommendations, so I guess I do appreciate them), but I am wary of what the algorithm had to do to figure out what I might like and suspicious of the platform's motivations in making that recommendation. The better the recommendation, the more frustrated I get at the situation, even (or especially!) if the algorithm is doing a good job!
+
+This happened earlier this week when the Shop app that I keep on my iPhone to facilitate certain web transactions recommended a planner for me. The planner was a gamified one that took cues from games like Dungeons and Dragons to make the process of goal-setting and -achieving more interesting and fun. I wondered why Shop was recommending me planners (which I had been thinking about) or gamified planners in particular (one of which I'd spied on Etsy—how is Etsy data getting to Shopify?).
+
+And yet, the planner was spot on the kind of thing I had been looking for—and a better choice than the only other candidate I'd been looking for. It was a great recommendation! I've been experiencing serious plannerlust over the past month or so, of an intensity that I haven't felt for a few years, and a TTRPG-flavored planner seemed particularly interesting to me. Besides feeling creeped out by the recommendation, one of the things that has stopped me from purchasing this candidate is that I'm having complicated feelings about the overall idea of productivity. I find value in staying organized, and I think it's important to get things done—and have even been feeling like I've fallen behind on that recently. Yet, I also think there's value in pushing back against the cult of productivity, in not making "getting things done" the main measure of my success as a person.
+
+Naturally (for me), these two experiences combined to get me thinking about Jacques Ellul's skepticism of efficacy and efficiency as measures of value. Yes, the recommendation algorithm did a good job in bringing a specific planner to my attention! But maybe "doing a good job" is not in and of itself justification for whatever darke magick Shopify had to do to figure out that that was the planner I was looking for. Yes, that planner would probably help me be more productive as I head into the new year! But maybe "being productive" is not the way that I ought to be orienting myself as a person as I consider 2027.
