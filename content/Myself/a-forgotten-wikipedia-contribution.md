@@ -1,0 +1,15 @@
+---
+types: ["macro"]
+date: 2026-12-22T12:17:23-05:00
+title: "a forgotten Wikipedia contribution"
+tags: ["Wikipedia","parenting","Brume","bd"]
+---
+I got an email from Wikipedia today alerting me to a message left on the talk page for my Wikipedia account, something I hadn't thought about for years. The message let me know that a Bangla (Bengali) version of [Free Children from War conference](https://en.wikipedia.org/wiki/Free_Children_from_War_conference) page that I'd created in July of 2010 had been linked back to my English original. 
+
+I have zero memory of creating this page, though the subject and timing of the page make sense. This was shortly after I'd *really* discovered the power of Wikipedia (I'd known about it for years but had only recently appreciated just how much an everyday person could contribute), and it was while I was living in Geneva interning at [a Swiss NGO](https://en.wikipedia.org/wiki/Geneva_Call) whose own Wikipedia page I didn't create but made some additions to that summer. I don't know what the exact connection between the NGO and that conference was, but the two overlap clearly enough that I had to have stumbled my way into creating that page based on the work I was doing over the summer.
+
+It's kind of neat to see what's happened to my forgotten page creation in the past 16(!) years. It has a French translation and now a Bangla one. It's been given one of those neat "Part of a series" boxes, futureproofed with some Internet Archive work, and generally been fleshed out by better editors than I am. Without patting myself on the back too much, this feels somehow indicative of the entire Wikipedia ideal: A college student with a summer-long interest in Wikipedia and human rights NGOs created something ages ago, and it's since expanded in small but helpful ways.
+
+I've been meaning for a while to get back into Wikipedia in this way. I've made some choice edits during this time. I'm proud that when I got upset about the Wikipédia page for [one of my favorite internet radio stations](https://fr.wikipedia.org/wiki/DKL_Dreyeckland) having a bad link, I fixed it rather than complaining about it. Just now, while writing this post, I also fixed an embarrassing error in the characters list on the page for [a recent George Smiley novel](https://en.wikipedia.org/wiki/Karla%27s_Choice), one that so threw me when I discovered it a couple of days ago that I did some frantic searching to make sure I hadn't missed an important detail while twice [reading the book](https://spencergreenhalgh.com/titles/karlas-choice/). (I hadn't.) 
+
+I also had a delightful conversation with my daughter recently where I explained to her that we could work together to add to Wikipedia on a subject that she was interested in. I proposed adding an English article for some of her favorite (originally in French) comic series, and we keep meaning to get to that. This little email has made me feel a lot of feelings, and I hope it will finally be the kick in the pants that I need to get more involved with a wonderful and crucial part of the web as it should be.
