@@ -5,7 +5,7 @@ title: "media I consumed in 2025"
 tags: ["Kanopy"]
 ---
 
-I considered whether to add my new album reviews (or my not-as-new tea reviews) to this post this year but decided against it because they don't feel like they fit with the overall vibe. Lots more movies and tv this year (thanks, Kanopy!), and holy crap, I forgot this wad the year of all those Doctor Who radio stories. I'll also be interested to see the book count when I run the Siri Shortcut that does the counting.
+I considered whether to add my new album reviews (or my not-as-new tea reviews) to this post this year but decided against it because they don't feel like they fit with the overall vibe. Lots more movies and tv this year (thanks, Kanopy!), and holy crap, I forgot this was the year of all those Doctor Who radio stories. I'll also be interested to see the book count when I run the Siri Shortcut that does the counting.
 
 No more fanfare, just a post!
 
