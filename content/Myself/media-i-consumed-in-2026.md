@@ -1,7 +1,7 @@
 ---
 types: ["macro"]
-date: 2026-12-31T21:01:17-05:00
-title: "media I consumed in 2025"
+date: 2026-12-31T21:15:17-05:00
+title: "media I consumed in 2026"
 tags: ["Kanopy"]
 ---
 
